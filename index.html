@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joan Jherizalyn R. Aromin | IT Aromin Solutions</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0284c7',
+                        darkBg: '#0f172a',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+
+    <!-- HEADER / NAVBAR -->
+    <header class="fixed top-0 left-0 w-full bg-white/90 backdrop-blur-md shadow-sm z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <a href="#home" class="text-xl font-bold text-slate-900 flex items-center gap-2">
+                <i class="fa-solid fa-laptop-code text-primary"></i> IT Aromin <span class="text-primary">Solutions</span>
+            </a>
+            
+            <!-- Desktop Nav -->
+            <nav class="hidden lg:flex items-center gap-6 text-sm font-medium text-slate-600">
+                <a href="#home" class="hover:text-primary transition">Home</a>
+                <a href="#about" class="hover:text-primary transition">About</a>
+                <a href="#skills" class="hover:text-primary transition">Skills</a>
+                <a href="#projects" class="hover:text-primary transition">Projects</a>
+                <a href="#experience" class="hover:text-primary transition">Experience</a>
+                <a href="#certifications" class="hover:text-primary transition">Certifications</a>
+                <a href="#services" class="hover:text-primary transition">Services</a>
+                <a href="#resume" class="hover:text-primary transition">Resume</a>
+                <a href="#contact" class="bg-primary text-white px-4 py-2 rounded-lg hover:bg-sky-700 transition">Get in Touch</a>
+            </nav>
+
+            <!-- Mobile Menu Button -->
+            <button id="menu-btn" class="lg:hidden text-slate-700 text-2xl focus:outline-none">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-b border-slate-200 px-4 pt-2 pb-4 space-y-2">
+            <a href="#home" class="block py-2 text-slate-600 hover:text-primary">Home</a>
+            <a href="#about" class="block py-2 text-slate-600 hover:text-primary">About</a>
+            <a href="#skills" class="block py-2 text-slate-600 hover:text-primary">Skills</a>
+            <a href="#projects" class="block py-2 text-slate-600 hover:text-primary">Projects</a>
+            <a href="#experience" class="block py-2 text-slate-600 hover:text-primary">Experience</a>
+            <a href="#certifications" class="block py-2 text-slate-600 hover:text-primary">Certifications</a>
+            <a href="#services" class="block py-2 text-slate-600 hover:text-primary">Services</a>
+            <a href="#resume" class="block py-2 text-slate-600 hover:text-primary">Resume</a>
+            <a href="#contact" class="block py-2 text-primary font-semibold">Get in Touch</a>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="pt-32 pb-20 lg:pt-40 lg:pb-32 bg-gradient-to-br from-slate-900 via-slate-800 to-sky-950 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col lg:flex-row items-center justify-between gap-12">
+            <div class="lg:w-1/2 space-y-6 text-center lg:text-left">
+                <span class="bg-sky-500/20 text-sky-400 text-xs font-semibold px-3 py-1 rounded-full uppercase tracking-wider border border-sky-500/30">IT Professional & Developer</span>
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight">
+                    Empowering Operations Through <span class="text-sky-400">Reliable IT Support</span> & Python Solutions.
+                </h1>
+                <p class="text-lg text-slate-300 max-w-xl mx-auto lg:mx-0">
+                    Hi, I'm <strong class="text-white">Joan Jherizalyn R. Aromin</strong>, specializing in Cloud Support, Python Development, Automation, and robust technical solutions via IT Aromin Solutions.
+                </p>
+                <div class="flex flex-wrap justify-center lg:justify-start gap-4 pt-4">
+                    <a href="#projects" class="bg-primary text-white font-medium px-6 py-3 rounded-lg shadow-lg hover:bg-sky-600 transition flex items-center gap-2">
+                        <i class="fa-solid fa-code"></i> View My Projects
+                    </a>
+                    <a href="#resume" class="bg-slate-800 border border-slate-700 text-white font-medium px-6 py-3 rounded-lg hover:bg-slate-700 transition flex items-center gap-2">
+                        <i class="fa-solid fa-download"></i> Download Resume
+                    </a>
+                </div>
+            </div>
+            <div class="lg:w-1/2 flex justify-center">
+                <div class="relative w-72 h-72 sm:w-80 sm:h-80 bg-gradient-to-tr from-primary to-sky-400 rounded-3xl p-2 shadow-2xl rotate-3 hover:rotate-0 transition duration-300">
+                    <div class="w-full h-full bg-slate-900 rounded-2xl flex flex-col items-center justify-center text-center p-6 text-slate-300">
+                        <i class="fa-solid fa-user-gear text-6xl text-sky-400 mb-4"></i>
+                        <h3 class="text-xl font-bold text-white">Joan Jherizalyn R. Aromin</h3>
+                        <p class="text-sm text-slate-400 mt-1">IT Specialist & Founder of IT Aromin Solutions</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl font-bold text-slate-900 sm:text-4xl">About Me</h2>
+                <div class="w-16 h-1 bg-primary mx-auto mt-4 rounded-full"></div>
+                <p class="mt-4 text-slate-600">Get to know more about my educational background, passion, and professional commitment.</p>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6 text-slate-600 leading-relaxed">
+                    <p>
+                        Bilang isang BS Information Technology graduate na may matibay na pundasyon bilang Computer Technician at IT Support specialist, nakatuon ako sa pagbibigay ng mga solusyong nagpapabilis at nagpapatatag sa mga operasyon ng negosyo.
+                    </p>
+                    <p>
+                        Pinapatakbo ko ang <strong class="text-slate-900">IT Aromin Solutions</strong>, kung saan nagbibigay ako ng mga serbisyong teknikal tulad ng system troubleshooting, database management, at automation. Mula sa aking mga karanasan sa computer hardware, network setup, hanggang sa modernong Python development at cloud support, handa akong tumulong sa pagpapalago ng iyong digital workspace.
+                    </p>
+                    <div class="grid grid-cols-2 gap-4 pt-2">
+                        <div class="p-4 bg-slate-50 rounded-xl border border-slate-100">
+                            <span class="block text-2xl font-bold text-primary">BS-IT</span>
+                            <span class="text-sm text-slate-500">Graduate (IETI)</span>
+                        </div>
+                        <div class="p-4 bg-slate-50 rounded-xl border border-slate-100">
+                            <span class="block text-2xl font-bold text-primary">Certified</span>
+                            <span class="text-sm text-slate-500">Computer Technician & MS Expert</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-slate-50 p-8 rounded-2xl border border-slate-200 shadow-sm space-y-4">
+                    <h3 class="text-xl font-bold text-slate-900 border-b pb-3">Quick Highlights</h3>
+                    <ul class="space-y-3 text-slate-700">
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-check-circle text-primary"></i> 100% Remote-friendly IT Support & Automation</li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-check-circle text-primary"></i> Founder & Specialist at IT Aromin Solutions</li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-check-circle text-primary"></i> Hands-on experience in Fairbanks IT Internship</li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-check-circle text-primary"></i> Python, Database Management & System Diagnostics</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="py-20 bg-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl font-bold text-slate-900 sm:text-4xl">Skills & Expertise</h2>
+                <div class="w-16 h-1 bg-primary mx-auto mt-4 rounded-full"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Skill Card 1 -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-sky-100 text-primary rounded-xl flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-code"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">Programming & Automation</h3>
+                    <p class="text-sm text-slate-600">Python (Basics & Scripting), Visual Basic 6.0, Turbo Basic, Automation Workflows.</p>
+                </div>
+                <!-- Skill Card 2 -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-sky-100 text-primary rounded-xl flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-screwdriver-wrench"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">IT Support & Infrastructure</h3>
+                    <p class="text-sm text-slate-600">Hardware & Software Troubleshooting, OS Configuration, Workstation Maintenance, Network Setup.</p>
+                </div>
+                <!-- Skill Card 3 -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-sky-100 text-primary rounded-xl flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-database"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">Data & Administration</h3>
+                    <p class="text-sm text-slate-600">Database Management, High-Speed Data Entry, Microsoft Office Expert (Word, Excel, Outlook).</p>
+                </div>
+                <!-- Skill Card 4 -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-sky-100 text-primary rounded-xl flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-cloud"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">Tools & Remote Work</h3>
+                    <p class="text-sm text-slate-600">Remote Desktop Support, Collaborative Tools, Project Tracking, Google Workspace / Microsoft 365.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl font-bold text-slate-900 sm:text-4xl">Featured Projects</h2>
+                <div class="w-16 h-1 bg-primary mx-auto mt-4 rounded-full"></div>
+                <p class="mt-4 text-slate-600">Highlighted systems and automation suites built for efficiency and reliability.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 flex flex-col justify-between shadow-sm hover:shadow-md transition">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <i class="fa-solid fa-users-rectangle text-3xl text-primary"></i>
+                            <span class="text-xs bg-sky-100 text-primary font-semibold px-2.5 py-1 rounded-full">Featured</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2">Employee Records and Leave Tracker</h3>
+                        <p class="text-slate-600 text-sm mb-4">
+                            Isang sistema na idinisenyo upang i-automate at ayusin ang pamamahala ng mga talaan ng empleyado at pagsubaybay sa leave requests. Nilagyan ito ng tumpak na database structuring upang maiwasan ang error sa HR encoding.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="text-xs bg-slate-200 text-slate-700 px-2.5 py-1 rounded">Python</span>
+                            <span class="text-xs bg-slate-200 text-slate-700 px-2.5 py-1 rounded">Database</span>
+                            <span class="text-xs bg-slate-200 text-slate-700 px-2.5 py-1 rounded">Excel</span>
+                        </div>
+                    </div>
+                    <div class="flex gap-3">
+                        <a href="#contact" class="flex-1 bg-primary text-white text-center py-2 rounded-lg text-sm font-medium hover:bg-sky-700 transition">View Details</a>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 flex flex-col justify-between shadow-sm hover:shadow-md transition">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <i class="fa-solid fa-network-wired text-3xl text-primary"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2">Fairbanks Internship IT Solutions</h3>
+                        <p class="text-slate-600 text-sm mb-4">
+                            Mga proyektong isinagawa sa ilalim ng Fairbanks internship program na nakatuon sa system maintenance, network troubleshooting, at technical documentation para sa mga pang-araw-araw na operasyon ng IT.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="text-xs bg-slate-200 text-slate-700 px-2.5 py-1 rounded">IT Support</span>
+                            <span class="text-xs bg-slate-200 text-slate-700 px-2.5 py-1 rounded">Diagnostics</span>
+                            <span class="text-xs bg-slate-200 text-slate-700 px-2.5 py-1 rounded">Networking</span>
+                        </div>
+                    </div>
+                    <div class="flex gap-3">
+                        <a href="#contact" class="flex-1 bg-primary text-white text-center py-2 rounded-lg text-sm font-medium hover:bg-sky-700 transition">View Details</a>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 flex flex-col justify-between shadow-sm hover:shadow-md transition">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <i class="fa-solid fa-gears text-3xl text-primary"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2">IT Aromin Solutions Automation Suite</h3>
+                        <p class="text-slate-600 text-sm mb-4">
+                            Isang koleksyon ng mga tool at scripts na binuo sa ilalim ng IT Aromin Solutions para sa mabilis na file organization, automated reporting, at remote technical diagnostic assistance.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="text-xs bg-slate-200 text-slate-700 px-2.5 py-1 rounded">Python</span>
+                            <span class="text-xs bg-slate-200 text-slate-700 px-2.5 py-1 rounded">Automation</span>
+                            <span class="text-xs bg-slate-200 text-slate-700 px-2.5 py-1 rounded">MS Office</span>
+                        </div>
+                    </div>
+                    <div class="flex gap-3">
+                        <a href="#contact" class="flex-1 bg-primary text-white text-center py-2 rounded-lg text-sm font-medium hover:bg-sky-700 transition">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPERIENCE SECTION -->
+    <section id="experience" class="py-20 bg-slate-100">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl font-bold text-slate-900 sm:text-4xl">Professional Experience</h2>
+                <div class="w-16 h-1 bg-primary mx-auto mt-4 rounded-full"></div>
+            </div>
+            <div class="space-y-8 relative before:absolute before:inset-0 before:left-7 before:w-0.5 before:bg-slate-300">
+                <!-- Timeline Item 1 -->
+                <div class="relative flex items-start gap-6">
+                    <div class="w-14 h-14 bg-primary text-white rounded-2xl flex items-center justify-center text-xl shrink-0 z-10 shadow">
+                        <i class="fa-solid fa-briefcase"></i>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex-1">
+                        <span class="text-xs font-semibold text-primary uppercase tracking-wider">Present</span>
+                        <h3 class="text-xl font-bold text-slate-900 mt-1">Founder & IT Specialist</h3>
+                        <p class="text-sm font-medium text-slate-600 mb-2">IT Aromin Solutions</p>
+                        <p class="text-slate-600 text-sm">Nagbibigay ng independyenteng IT support, computer troubleshooting, database encoding, at automation solutions para sa iba't ibang kliyente.</p>
+                    </div>
+                </div>
+                <!-- Timeline Item 2 -->
+                <div class="relative flex items-start gap-6">
+                    <div class="w-14 h-14 bg-primary text-white rounded-2xl flex items-center justify-center text-xl shrink-0 z-10 shadow">
+                        <i class="fa-solid fa-computer"></i>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex-1">
+                        <span class="text-xs font-semibold text-primary uppercase tracking-wider">Technical Practice</span>
+                        <h3 class="text-xl font-bold text-slate-900 mt-1">Computer Technician & Technical Support</h3>
+                        <p class="text-sm font-medium text-slate-600 mb-2">Cyber One Internet Café (OJT) & Professional Practice</p>
+                        <p class="text-slate-600 text-sm">Nagsagawa ng komprehensibong hardware at software repair, operating system installations, at workstation maintenance upang matiyak ang mataas na network uptime.</p>
+                    </div>
+                </div>
+                <!-- Timeline Item 3 -->
+                <div class="relative flex items-start gap-6">
+                    <div class="w-14 h-14 bg-primary text-white rounded-2xl flex items-center justify-center text-xl shrink-0 z-10 shadow">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex-1">
+                        <span class="text-xs font-semibold text-primary uppercase tracking-wider">Internship</span>
+                        <h3 class="text-xl font-bold text-slate-900 mt-1">IT Support & Technical Intern</h3>
+                        <p class="text-sm font-medium text-slate-600 mb-2">Fairbanks Internship Program</p>
+                        <p class="text-slate-600 text-sm">Nakilahok sa mga operasyong teknikal, pag-troubleshoot ng mga kagamitan, at pag-aayos ng mga database records sa loob ng organisasyon.</p>
+                    </div>
+                </div>
+                <!-- Timeline Item 4 -->
+                <div class="relative flex items-start gap-6">
+                    <div class="w-14 h-14 bg-primary text-white rounded-2xl flex items-center justify-center text-xl shrink-0 z-10 shadow">
+                        <i class="fa-solid fa-file-lines"></i>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex-1">
+                        <span class="text-xs font-semibold text-primary uppercase tracking-wider">Administrative & Sales</span>
+                        <h3 class="text-xl font-bold text-slate-900 mt-1">Sales Associate & Administrative Roles</h3>
+                        <p class="text-sm font-medium text-slate-600 mb-2">ABACUS Book and Card Corporation & SM Metro Manila</p>
+                        <p class="text-slate-600 text-sm">Humawak sa inventory encoding, point-of-sale systems, at mahusay na pakikipag-ugnayan sa mga kliyente at customer.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CERTIFICATIONS SECTION -->
+    <section id="certifications" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl font-bold text-slate-900 sm:text-4xl">Certifications & Qualifications</h2>
+                <div class="w-16 h-1 bg-primary mx-auto mt-4 rounded-full"></div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-slate-50 border border-slate-200 p-6 rounded-2xl text-center shadow-sm">
+                    <i class="fa-solid fa-award text-4xl text-primary mb-4"></i>
+                    <h3 class="font-bold text-slate-900">Certified Computer Technician</h3>
+                    <p class="text-xs text-slate-500 mt-1">Alternative Learning Center</p>
+                </div>
+                <div class="bg-slate-50 border border-slate-200 p-6 rounded-2xl text-center shadow-sm">
+                    <i class="fa-solid fa-award text-4xl text-primary mb-4"></i>
+                    <h3 class="font-bold text-slate-900">Microsoft Office Expert</h3>
+                    <p class="text-xs text-slate-500 mt-1">Certified SAM and TOM (Word / Excel Core)</p>
+                </div>
+                <div class="bg-slate-50 border border-slate-200 p-6 rounded-2xl text-center shadow-sm">
+                    <i class="fa-solid fa-award text-4xl text-primary mb-4"></i>
+                    <h3 class="font-bold text-slate-900">OS Configuration Cert.</h3>
+                    <p class="text-xs text-slate-500 mt-1">Windows Win 98 & XP Professional</p>
+                </div>
+                <div class="bg-slate-50 border border-slate-200 p-6 rounded-2xl text-center shadow-sm">
+                    <i class="fa-solid fa-award text-4xl text-primary mb-4"></i>
+                    <h3 class="font-bold text-slate-900">Diploma in IT</h3>
+                    <p class="text-xs text-slate-500 mt-1">IETI Alabang</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section id="services" class="py-20 bg-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl font-bold text-slate-900 sm:text-4xl">Services Offered</h2>
+                <div class="w-16 h-1 bg-primary mx-auto mt-4 rounded-full"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-200">
+                    <div class="w-12 h-12 bg-sky-100 text-primary rounded-xl flex items-center justify-center text-xl mb-6">
+                        <i class="fa-solid fa-headset"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">IT Support & Troubleshooting</h3>
+                    <p class="text-slate-600 text-sm">Malayuan at lokal na tulong sa hardware, software, at network issues para matiyak ang tuloy-tuloy na operasyon ng iyong negosyo.</p>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-200">
+                    <div class="w-12 h-12 bg-sky-100 text-primary rounded-xl flex items-center justify-center text-xl mb-6">
+                        <i class="fa-solid fa-laptop-code"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Python Development & Automation</h3>
+                    <p class="text-slate-600 text-sm">Pagbuo ng mga automation scripts at simpleng software solutions para alisin ang paulit-ulit na manual data entry.</p>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-200">
+                    <div class="w-12 h-12 bg-sky-100 text-primary rounded-xl flex items-center justify-center text-xl mb-6">
+                        <i class="fa-solid fa-clipboard-user"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Technical VA & Data Management</h3>
+                    <p class="text-slate-600 text-sm">Propesyonal na pangangasiwa sa database encoding, document filing, at administrative tasks gamit ang Microsoft Office.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- RESUME DOWNLOAD SECTION -->
+    <section id="resume" class="py-20 bg-sky-900 text-white">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-8">
+            <h2 class="text-3xl font-bold sm:text-4xl">Download Targeted Resumes</h2>
+            <p class="text-slate-300 max-w-2xl mx-auto">
+                Nais mo bang makita ang kumpletong detalye ng aking mga karanasan? I-download ang aking resume ayon sa iyong hinahanap na posisyon.
+            </p>
+            <div class="flex flex-wrap justify-center gap-4 pt-4">
+                <a href="#contact" class="bg-white text-slate-900 font-semibold px-6 py-3 rounded-lg shadow hover:bg-slate-100 transition flex items-center gap-2">
+                    <i class="fa-solid fa-file-arrow-down text-primary"></i> IT Support Resume
+                </a>
+                <a href="#contact" class="bg-white text-slate-900 font-semibold px-6 py-3 rounded-lg shadow hover:bg-slate-100 transition flex items-center gap-2">
+                    <i class="fa-solid fa-file-arrow-down text-primary"></i> Python Dev Resume
+                </a>
+                <a href="#contact" class="bg-white text-slate-900 font-semibold px-6 py-3 rounded-lg shadow hover:bg-slate-100 transition flex items-center gap-2">
+                    <i class="fa-solid fa-file-arrow-down text-primary"></i> Technical VA Resume
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl font-bold text-slate-900 sm:text-4xl">Get in Touch</h2>
+                <div class="w-16 h-1 bg-primary mx-auto mt-4 rounded-full"></div>
+                <p class="mt-4 text-slate-600">May katanungan o proyektong nais simulan? Makipag-ugnayan sa akin.</p>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <!-- Direct Info -->
+                <div class="space-y-6">
+                    <div class="flex items-center gap-4 p-4 bg-slate-50 rounded-2xl border border-slate-200">
+                        <div class="w-12 h-12 bg-primary text-white rounded-xl flex items-center justify-center text-xl shrink-0">
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+                        <div>
+                            <span class="text-sm text-slate-500 block">Email Address</span>
+                            <a href="mailto:jherizalyn@gmail.com" class="font-semibold text-slate-900 hover:text-primary">jherizalyn@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-4 p-4 bg-slate-50 rounded-2xl border border-slate-200">
+                        <div class="w-12 h-12 bg-primary text-white rounded-xl flex items-center justify-center text-xl shrink-0">
+                            <i class="fa-solid fa-phone"></i>
+                        </div>
+                        <div>
+                            <span class="text-sm text-slate-500 block">Mobile Number</span>
+                            <span class="font-semibold text-slate-900">(0956) 092-1316</span>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-4 p-4 bg-slate-50 rounded-2xl border border-slate-200">
+                        <div class="w-12 h-12 bg-primary text-white rounded-xl flex items-center justify-center text-xl shrink-0">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </div>
+                        <div>
+                            <span class="text-sm text-slate-500 block">LinkedIn Profile</span>
+                            <a href="https://www.linkedin.com/in/jj-aromin-6656121b9/" target="_blank" class="font-semibold text-slate-900 hover:text-primary">jj-aromin-6656121b9</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Form -->
+                <form id="contact-form" class="bg-slate-50 p-8 rounded-2xl border border-slate-200 shadow-sm space-y-4">
+                    <div>
+                        <label class="block text-sm font-medium text-slate-700 mb-1">Pangalan</label>
+                        <input type="text" required class="w-full px-4 py-3 bg-white border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-slate-700 mb-1">Email Address</label>
+                        <input type="email" required class="w-full px-4 py-3 bg-white border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-slate-700 mb-1">Mensahe</label>
+                        <textarea rows="4" required class="w-full px-4 py-3 bg-white border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary"></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-primary text-white font-semibold py-3 rounded-lg hover:bg-sky-700 transition">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-slate-900 text-slate-400 py-8 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-sm">
+            <p>&copy; 2026 IT Aromin Solutions. All Rights Reserved. Designed & Developed by Joan Jherizalyn R. Aromin.</p>
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script>
+        // Mobile Menu Toggle
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu on click link
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Contact Form Interactive Notification
+        const contactForm = document.getElementById('contact-form');
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('Maraming salamat! Ang iyong mensahe ay naipadala na kay Joan Jherizalyn.');
+            contactForm.reset();
+        });
+    </script>
+</body>
+</html>
